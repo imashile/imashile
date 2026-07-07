@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi there  , 
+
+'
+👋 Hi, I’m @dgershman
+💞️ I’m looking to collaborate on AI Coding Security, Zero Trust, Deception Technology.
+📫 How to reach me danny@radiusmethod.com
+
 
 <!--
 **imashile/imashile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
